@@ -1,5 +1,5 @@
 # project summary - Portfolio website
-## (Combination of LOGIC + DESIGN + ART)
+### (Combination of LOGIC + DESIGN + ART)
 
 This proposal outlines the development of a portfolio website for Viren Bhadiyadra, addressing the critical need for a compelling online presence that effectively showcases his professional skills and achievements. The primary problem identified is the absence of a cohesive and engaging digital platform where potential employers and clients can easily access Viren’s work and expertise.
 
@@ -19,5 +19,13 @@ This portfolio website aims to enhance Viren Bhadiyadra’s professional image, 
 
 ### Responsiveness and Adaptability:
 * **Justification:** Measuring how well the user interface adapts to different screen sizes and devices is critical for ensuring a seamless user experience across all platforms. This KPI involves evaluating design elements for responsiveness and verifying that the website performs optimally on both desktop and mobile devices. Responsiveness and adaptability are chosen as KPIs to guarantee that the website provides a consistent and high-quality experience for all users, regardless of their device. This approach enhances accessibility and user satisfaction, which are vital for maintaining a professional and effective online presence.
+
+# Competitive analysis
+
+| Header 1 | Header 2 | Header 3 |
+|----------|----------|----------|
+| Row 1    | Data 1   | Data 2   |
+| Row 2    | Data 3   | Data 4   |
+| Row 3    | Data 5   | Data 6   |
 
 
