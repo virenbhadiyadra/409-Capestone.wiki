@@ -49,7 +49,7 @@
 
 **Set Up Project Management Tool**
 
-* Set up a project management tool (e.g., Trello, Asana) for tracking tasks and milestones.
+* Set up a project management tool for tracking tasks and milestones.
 
 ### Frontend Development
 
@@ -89,7 +89,7 @@
 
 **Conduct Accessibility Testing**
 
-* Ensure the website meets accessibility standards (e.g., WCAG).
+* Ensure the website meets accessibility standards.
 
 ### Deployment
 
@@ -125,11 +125,7 @@
 
 **Develop Store Section**
 
-* Set up a basic store section to showcase and sell products or services.
-
-**Create Analytics Setup**
-
-* Set up Google Analytics to track website performance and user behavior.
+* Set up a basic store section to showcase and sell products.
 
 ### Maintenance and Updates
 
