@@ -37,7 +37,9 @@ This portfolio website aims to enhance Viren Bhadiyadra’s professional image, 
 # Learning objectives
 
 I’m good at creating attractive visual designs but not very experienced with animations. To improve my skills, I will research the basic concepts and techniques for animations in web development, focusing on CSS and JavaScript.
-**CSS Animation & JavaScript Animation Libraries: **I will learn about important features like @keyframes, transitions, and transforms to create smooth animations using CSS. I plan to explore popular libraries like GSAP and Anime.js, which can help me create more complex animations. Understanding how to use these tools effectively will be important.
+
+**CSS Animation & JavaScript Animation Libraries:** I will learn about important features like @keyframes, transitions, and transforms to create smooth animations using CSS. I plan to explore popular libraries like GSAP and Anime.js, which can help me create more complex animations. Understanding how to use these tools effectively will be important.
+
 **Performance Optimization:** I will look into best practices for making animations run smoothly on different devices. This includes minimizing issues like reflow and repaint and using techniques like requestAnimationFrame.
 
 
