@@ -22,11 +22,18 @@ This portfolio website aims to enhance Viren Bhadiyadra’s professional image, 
 
 # Competitive analysis
 
-| Product Name          | Website                     | Platform                        | Cost / Payment Model | Time on Market            | Key Features                               | Traffic/Download                        | Strengths                                      | Weaknesses                                   |
-|-----------------------|-----------------------------|---------------------------------|----------------------|---------------------------|--------------------------------------------|-----------------------------------------|------------------------------------------------|----------------------------------------------|
-| Marching Ants        | marchingants.net            | HTML, CSS, JavaScript           | Not Applicable       | September 2021            | Portfolio Showcase, Easy Navigation, Easy Contact | 41 Daily visitors (from India 45%)      | Huge portfolio to show, Strong Client hold, Good UX Research | Loading time, UI Design, Contact (Email only) |
-| And Walsh             | andwalsh.com                | HTML, CSS, JavaScript           | Not Applicable       | December 2020             | Portfolio Showcase, UX Design, Print Media and Deliveries | 3.1k Daily visitors (from U.S. 51%)    | UX Design, UX Research, Portfolio size and Quality | UI Design (Links), Information Lacking       |
-| Mike Mills            | mikemillsmikemills.com      | HTML, CSS, JavaScript           | Not Applicable       | August 2021               | Portfolio Showcase, Simple UX, Minimalist  | 695 Daily visitors (from U.S. 84%)      | Overall UX, Strong Portfolio, Brand Name, Minimalist | UI Design, No Contact Available               |
+| Feature                      | Marching Ants               | And Walsh                   | Mike Mills               |
+|------------------------------|-----------------------------|----------------------------|--------------------------|
+| Product Name                 | Marching Ants               | And Walsh                  | Mike Mills               |
+| Website                      | marchingants.net            | andwalsh.com               | mikemillsmikemills.com   |
+| Platform                     | HTML, CSS, JavaScript       | HTML, CSS, JavaScript      | HTML, CSS, JavaScript     |
+| Cost / Payment Model         | Not Applicable              | Not Applicable             | Not Applicable           |
+| Time on Market               | September 2021              | December 2020              | August 2021              |
+| Key Features                 | Portfolio Showcase, Easy Navigation, Easy Contact | Portfolio Showcase, UX Design, Print Media and Deliveries | Portfolio Showcase, Simple UX, Minimalist |
+| Traffic/Download             | 41 Daily visitors (from India 45%) | 3.1k Daily visitors (from U.S. 51%) | 695 Daily visitors (from U.S. 84%) |
+| Strengths                    | Huge portfolio to show, Strong Client hold, Good UX Research | UX Design, UX Research, Portfolio size and Quality | Overall UX, Strong Portfolio, Brand Name, Minimalist |
+| Weaknesses                   | Loading time, UI Design, Contact (Email only) | UI Design (Links), Information Lacking | UI Design, No Contact Available |
+
 
 
 
