@@ -37,7 +37,7 @@
 
 * Create or source icons and graphics that align with the visual design.
 
-### Development Setup
+### Environment Setup
 
 **Choose a Tech Stack**
 
@@ -51,7 +51,7 @@
 
 * Set up a project management tool for tracking tasks and milestones.
 
-### Frontend Development
+### Development
 
 **Build HTML Structure**
 
