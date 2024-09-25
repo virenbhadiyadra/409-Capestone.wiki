@@ -101,6 +101,27 @@ Preferred Features:
 
 2.Mohmmad Bharmal requires a portfolio website that effectively highlights design skills, detailed project work, and client testimonials. The site should be well-organized and easy to navigate, providing clear and specific information about UI/UX projects. Additionally, it should facilitate quick and efficient communication for potential collaborations and project discussions.
 
+# User journey map 
+
+## 1. Prospective Employer: Ravi Bhatti
+
+| Stage                | Actions                                               | Touchpoints                  | Emotions        | Pain Points                                       | Opportunities                                  |
+|----------------------|------------------------------------------------------|------------------------------|------------------|--------------------------------------------------|------------------------------------------------|
+| Awareness            | Searches for design candidates                        | Search engines, LinkedIn     | Curious          | Overwhelmed by choices                           | Targeted ads for streamlined options           |
+| Exploration          | Visits candidate portfolios                           | Portfolio website            | Interested       | Poor organization makes navigation hard          | Clear, structured portfolio sections           |
+| Evaluation           | Reviews skills and project case studies              | Portfolio website            | Focused          | Time constraints limit thorough review           | Quick-access summaries of skills               |
+| Decision             | Contacts candidates for interviews                    | Contact form, email          | Hopeful          | Limited communication options                     | Easy-to-find contact and social media links    |
+
+---
+
+## 2. Potential Client: Mohmmad Bharmal
+
+| Stage                | Actions                                               | Touchpoints                  | Emotions        | Pain Points                                       | Opportunities                                  |
+|----------------------|------------------------------------------------------|------------------------------|------------------|--------------------------------------------------|------------------------------------------------|
+| Awareness            | Searches for design collaborators                    | Search engines, social media | Curious          | Many cluttered options                          | Highlight top portfolios                        |
+| Exploration          | Browses portfolios for skills and testimonials       | Portfolio website            | Engaged          | Difficulty finding specific project details      | Clear tags and filters for easy navigation     |
+| Evaluation           | Reviews past work and testimonials                    | Portfolio website            | Analytical       | Cluttered information can be overwhelming        | Streamlined, detailed project overviews        |
+| Decision             | Initiates contact for collaboration                   | Contact form, scheduling     | Hopeful          | Complicated contact methods                      | Simple, accessible contact forms               |
 
 
 
