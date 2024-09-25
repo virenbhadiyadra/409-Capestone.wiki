@@ -44,6 +44,59 @@ I will learn about important features like @keyframes, transitions, and transfor
 ### Performance Optimization:
 I will look into best practices for making animations run smoothly on different devices. This includes minimizing issues like reflow and repaint and using techniques like requestAnimationFrame.
 
+# User Personas
+### 1. Prospective Employers
+
+Name: Ravi Bhatti
+
+Occupation: Hiring Manager at a Tech Company
+
+Background: Ravi has a background in human resources and tech recruitment. He is responsible for identifying top talent and assessing their fit for Deign roles within his company.
+
+Goals:
+
+* Quickly evaluate candidates' skills and experiences.
+* Find a clear and concise presentation of candidates's UI Design, UX Design and UX Research.
+* Assess technical competencies and creativity.
+
+Pain Points:
+
+* Time constraints make it difficult to thoroughly review lengthy or poorly organized portfolios.
+* Difficulty in assessing the UX Research of showcased projects to the company’s needs.
+
+Preferred Features:
+
+* Easy-to-navigate sections highlighting skills and relevant projects.
+* Well-organized UX case studies with clear descriptions and outcomes.
+* Contact and social media links for further inquiry.
+
+### 2. Potential Clients
+
+Name: Mohmmad Bharmal
+
+Occupation: Freelance Entrepreneur
+
+Background: Mohmmad is a freelance entrepreneur looking for collaborators or Designers providers for upcoming projects. He is tech-savvy and frequently browse portfolios to find talented Design professionals.
+
+Goals:
+
+* Find Design skilled individuals who match their project requirements.
+* Evaluate past Design work and client testimonials to gauge reliability and quality.
+* Quickly connect with potential collaborators or Design service providers.
+
+Pain Points:
+
+* Overwhelmed by cluttered or effective design portfolio sites.
+* Difficulty finding specific information about UI/UX driven  projects. 
+
+Preferred Features:
+
+* Highlighted skills and a portfolio section with detailed UX research and UX Design.
+* Testimonials or case studies showcasing successful collaborations.
+* Easy-to-find contact form and options for scheduling consultations.
+
+
+
 
 
 
