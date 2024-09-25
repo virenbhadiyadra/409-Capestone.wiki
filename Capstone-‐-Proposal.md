@@ -112,17 +112,6 @@ Preferred Features:
 | Evaluation           | Reviews skills and project case studies              | Portfolio website            | Focused          | Time constraints limit thorough review           | Quick-access summaries of skills               |
 | Decision             | Contacts candidates for interviews                    | Contact form, email          | Hopeful          | Limited communication options                     | Easy-to-find contact and social media links    |
 
----
-
-## 2. Potential Client: Mohmmad Bharmal
-
-| Stage                | Actions                                               | Touchpoints                  | Emotions        | Pain Points                                       | Opportunities                                  |
-|----------------------|------------------------------------------------------|------------------------------|------------------|--------------------------------------------------|------------------------------------------------|
-| Awareness            | Searches for design collaborators                    | Search engines, social media | Curious          | Many cluttered options                          | Highlight top portfolios                        |
-| Exploration          | Browses portfolios for skills and testimonials       | Portfolio website            | Engaged          | Difficulty finding specific project details      | Clear tags and filters for easy navigation     |
-| Evaluation           | Reviews past work and testimonials                    | Portfolio website            | Analytical       | Cluttered information can be overwhelming        | Streamlined, detailed project overviews        |
-| Decision             | Initiates contact for collaboration                   | Contact form, scheduling     | Hopeful          | Complicated contact methods                      | Simple, accessible contact forms               |
-
 
 
 
