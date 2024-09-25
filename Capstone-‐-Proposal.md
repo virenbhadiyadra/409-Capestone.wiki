@@ -95,6 +95,13 @@ Preferred Features:
 * Testimonials or case studies showcasing successful collaborations.
 * Easy-to-find contact form and options for scheduling consultations.
 
+# Need Statement
+
+1.Ravi Bhatti requires a portfolio website that presents UI Design, UX Design, and UX Research work in a clear, concise, and well-organized manner. The site must facilitate quick evaluation of the candidate’s skills and creativity while addressing his time constraints and need for detailed UX research insights.
+
+2.Mohmmad Bharmal requires a portfolio website that effectively highlights design skills, detailed project work, and client testimonials. The site should be well-organized and easy to navigate, providing clear and specific information about UI/UX projects. Additionally, it should facilitate quick and efficient communication for potential collaborations and project discussions.
+
+
 
 
 
