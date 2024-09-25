@@ -22,17 +22,17 @@ This portfolio website aims to enhance Viren Bhadiyadra’s professional image, 
 
 # Competitive analysis
 
-| Feature                      | Marching Ants               | And Walsh                   | Mike Mills               |
+| **Feature **                     | Marching Ants               | And Walsh                   | Mike Mills               |
 |------------------------------|-----------------------------|----------------------------|--------------------------|
-| Product Name                 | Marching Ants               | And Walsh                  | Mike Mills               |
-| Website                      | marchingants.net            | andwalsh.com               | mikemillsmikemills.com   |
-| Platform                     | HTML, CSS, JavaScript       | HTML, CSS, JavaScript      | HTML, CSS, JavaScript     |
-| Cost / Payment Model         | Not Applicable              | Not Applicable             | Not Applicable           |
-| Time on Market               | September 2021              | December 2020              | August 2021              |
-| Key Features                 | Portfolio Showcase, Easy Navigation, Easy Contact | Portfolio Showcase, UX Design, Print Media and Deliveries | Portfolio Showcase, Simple UX, Minimalist |
-| Traffic/Download             | 41 Daily visitors (from India 45%) | 3.1k Daily visitors (from U.S. 51%) | 695 Daily visitors (from U.S. 84%) |
-| Strengths                    | Huge portfolio to show, Strong Client hold, Good UX Research | UX Design, UX Research, Portfolio size and Quality | Overall UX, Strong Portfolio, Brand Name, Minimalist |
-| Weaknesses                   | Loading time, UI Design, Contact (Email only) | UI Design (Links), Information Lacking | UI Design, No Contact Available |
+| **Product Name **                | Marching Ants               | And Walsh                  | Mike Mills               |
+| **Website    **                  | marchingants.net            | andwalsh.com               | mikemillsmikemills.com   |
+| **Platform                     **| HTML, CSS, JavaScript       | HTML, CSS, JavaScript      | HTML, CSS, JavaScript     |
+| **Cost / Payment Model **        | Not Applicable              | Not Applicable             | Not Applicable           |
+| **Time on Market               **| September 2021              | December 2020              | August 2021              |
+| **Key Features   **              | Portfolio Showcase, Easy Navigation, Easy Contact | Portfolio Showcase, UX Design, Print Media and Deliveries | Portfolio Showcase, Simple UX, Minimalist |
+|** Traffic/Download **            | 41 Daily visitors (from India 45%) | 3.1k Daily visitors (from U.S. 51%) | 695 Daily visitors (from U.S. 84%) |
+| **Strengths**                    | Huge portfolio to show, Strong Client hold, Good UX Research | UX Design, UX Research, Portfolio size and Quality | Overall UX, Strong Portfolio, Brand Name, Minimalist |
+| **Weaknesses   **                | Loading time, UI Design, Contact (Email only) | UI Design (Links), Information Lacking | UI Design, No Contact Available |
 
 
 
