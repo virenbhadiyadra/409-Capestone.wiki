@@ -34,6 +34,14 @@ This portfolio website aims to enhance Viren Bhadiyadra’s professional image, 
 | Strengths                | Huge portfolio to show, Strong Client hold, Good UX Research | UX Design, UX Research, Portfolio size and Quality | Overall UX, Strong Portfolio, Brand Name, Minimalist |
 | Weaknesses              | Loading time, UI Design, Contact (Email only) | UI Design (Links), Information Lacking | UI Design, No Contact Available |
 
+# Learning objectives
+
+I’m good at creating attractive visual designs but not very experienced with animations. To improve my skills, I will research the basic concepts and techniques for animations in web development, focusing on CSS and JavaScript.
+### CSS Animation Basics: I will learn about important features like @keyframes, transitions, and transforms to create smooth animations using CSS.
+### JavaScript Animation Libraries: I plan to explore popular libraries like GSAP and Anime.js, which can help me create more complex animations. Understanding how to use these tools effectively will be important.
+### Performance Optimization: I will look into best practices for making animations run smoothly on different devices. This includes minimizing issues like reflow and repaint and using techniques like requestAnimationFrame.
+### User Experience (UX) Principles: I need to understand how animations affect user experience. I will research guidelines to use animations in ways that enhance the interface rather than distract users.
+
 
 
 
