@@ -2,6 +2,10 @@
 
 [Project presentation.pptx](https://github.com/user-attachments/files/17139720/Project.presentation.pptx)
 
+# Presentation 1: Script
+
+[Presentation Script for Portfolio Website.pdf](https://github.com/user-attachments/files/17142864/Presentation.Script.for.Portfolio.Website.pdf)
+
 # Presentation 1 Report
 
 ### Instructor Feedback:
