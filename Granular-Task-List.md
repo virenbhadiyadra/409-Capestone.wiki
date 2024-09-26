@@ -1,146 +1,429 @@
-### Planning and Research
-**Define Goals and Target Audience**
+# 1. Planning & Research (6 Tasks)
 
-* Identify specific goals for the portfolio website and define the target audience.
+### Define Goals and Target Audience
 
-**Research Design Trends**
+* Specific: Identify the main objectives of the portfolio website and define the target audience.
 
-* Investigate current design trends and best practices for portfolio websites.
+* Measurable: Document 3-5 key goals and personas.
 
-**Create a Sitemap**
+* Achievable: Complete within 2 hours.
 
-* Develop a sitemap outlining the structure of the website.
+* Relevant: Ensures the website aligns with business objectives.
 
-**Competitor Analysis**
+* Time-bound: 2 hours
 
-* Analyze competitor portfolio websites to identify strengths and weaknesses.
+### Research Design Trends
 
-**Create User Personas**
+* Specific: Research modern portfolio website design trends.
 
-* Develop user personas to understand the target audience better.
+* Measurable: Identify 3-5 key design trends to incorporate.
 
-### Design
+* Achievable: Complete in 2 hours.
 
-**Develop Wireframes**
+* Relevant: Ensures a visually appealing and modern website.
 
-* Create wireframes for all key pages (Home, About Me, Projects, Skills, Blog, Store, Contact).
+* Time-bound: 2 hrs
 
-**Design Visual Elements**
+### Create Sitemap
 
-* Create a cohesive visual design, including color schemes, fonts, and branding.
+* Specific: Develop a sitemap with key pages like Home, About, Projects, Blog, Store, Contact.
 
-**Create Moodboard**
+* Measurable: Finalize sitemap with at least 6 pages.
 
-* Develop a moodboard to visualize the desired aesthetic and feel of the website.
+* Achievable: Complete within 2 hours.
 
-**Design Icons and Graphics**
+* Relevant: Provides a clear website structure.
 
-* Create or source icons and graphics that align with the visual design.
+* Time-bound: 2 hrs
 
-### Environment Setup
+### Competitor Analysis
 
-**Choose a Tech Stack**
+* Specific: Analyze 3-5 competitor websites.
 
-* Research and select a suitable tech stack for the project (HTML, CSS, JS frameworks).
+* Measurable: Document strengths and weaknesses.
 
-**Set Up Version Control**
+* Achievable: Spend 3 hours on analysis.
 
-* Establish a version control system (e.g., Git) for the project.
+* Relevant: Helps in benchmarking and identifying best practices.
 
-**Set Up Project Management Tool**
+* Time-bound: 3 hrs
 
-* Set up a project management tool for tracking tasks and milestones.
+### Create User Personas
 
-### Development
+* Specific: Develop 2-3 user personas based on target audience.
 
-**Build HTML Structure**
+* Measurable: Complete detailed personas with goals, behaviors, and challenges.
 
-* Develop the HTML structure for all pages with semantic markup.
+* Achievable: Spend 2 hours on this task.
+* Relevant: Helps in creating user-centered design.
 
-**Style with CSS**
+* Time-bound: 2 hrs
 
-* Apply CSS for visual design and ensure responsive layout.
+### Document Project Requirements
 
-**Implement JavaScript for Interactivity**
+* Specific: Gather and document technical and design requirements.
 
-* Add JavaScript to enhance user interactivity (e.g., navigation, animations).
+* Measurable: Complete a comprehensive list of at least 10 requirements.
 
-**Create Responsive Design**
+* Achievable: Allocate 2 hours.
 
-* Ensure that the website is fully responsive and adapts to different screen sizes.
+* Relevant: Ensures clear project scope.
 
-**Optimize Images**
+* Time-bound: 2 hrs
 
-* Compress and optimize images for faster loading times.
+# 2. Design (10 Tasks)
 
-### Testing
+### Develop Wireframes for Home Page
 
-**Conduct Usability Testing**
+* Specific: Create a wireframe layout for the Home page.
 
-* Perform usability testing with potential users to gather feedback.
+* Measurable: One finalized wireframe.
 
-**Test Across Devices and Browsers**
+* Achievable: Allocate 3 hours.
 
-* Ensure the website functions correctly across various devices and browsers.
+* Relevant: Provides the foundational layout for the homepage.
 
-**Fix Bugs and Optimize Performance**
+* Time-bound: 3 hrs
 
-* Identify and fix bugs; optimize website performance.
+### Develop Wireframes for About Page
 
-**Conduct Accessibility Testing**
+* Specific: Create a wireframe for the About page.
 
-* Ensure the website meets accessibility standards.
+* Measurable: One finalized wireframe.
 
-### Deployment
+* Achievable: Allocate 2 hours.
 
-**Choose a Hosting Platform**
+* Relevant: Ensures proper layout for presenting information about the creator.
 
-* Research and select a suitable hosting platform for the website.
+* Time-bound: 2  hrs
 
-**Set Up CPanel**
+### Develop Wireframes for Projects Page
 
-* Configure CPanel for the chosen hosting platform.
+* Specific: Design a wireframe for the Projects page.
 
-**Deploy the Website**
+* Measurable: One finalized wireframe.
 
-* Deploy the website to the hosting platform and ensure it is live.
+* Achievable: Spend 2 hours.
 
-**Set Up Domain Name**
+* Relevant: Highlights project work clearly.
 
-* Register and configure a domain name for the portfolio website.
+* Time-bound: 2 hrs
 
-### Post-Deployment
+### Develop Wireframes for Blog Page	
 
-**Monitor Performance and Gather Feedback**
+* Specific: Design a wireframe for the Blog page.
 
-* Monitor website performance and gather user feedback post-launch.
+* Measurable: One finalized wireframe.
 
-**Implement SEO Best Practices**
+* Achievable: Allocate 2 hours.
 
-* Optimize the website for search engines by implementing SEO best practices.
+* Relevant: Structures blog content effectively.
 
-**Create Blog Content**
+* Time-bound: 2 hrs
 
-* Write initial blog posts to populate the blog section of the website.
+### Develop Wireframes for Contact Page
 
-**Develop Store Section**
+* Specific: Create a wireframe for the Contact page.
 
-* Set up a basic store section to showcase and sell products.
+* Measurable: One finalized wireframe.
 
-### Maintenance and Updates
+* Achievable: Allocate 2 hours.
 
-**Create a Content Update Schedule**
+* Relevant: Ensures easy user interaction for inquiries.
 
-* Develop a schedule for regularly updating blog content and project showcases.
+* Time-bound: 2 hrs
 
-**Conduct Regular Backups**
+### Design Visual Elements
 
-* Set up a regular backup schedule for website data.
+* Specific: Design the visual style, including color schemes and fonts.
 
-**Review and Update SEO Strategies**
+* Measurable: Finalize 3 color schemes and 2 font choices.
 
-* Periodically review and adjust SEO strategies based on analytics data
+* Achievable: Allocate 4 hours.
 
-**Gather Client Feedback**
+* Relevant: Ensures visual cohesion.
 
-* Regularly gather feedback from clients to improve the website and its offerings.
+* Time-bound: 4 hrs
+
+### Create Moodboard
+
+* Specific: Compile a moodboard that represents the aesthetic of the website.
+
+* Measurable: Create one final moodboard with at least 10 elements.
+
+* Achievable: Allocate 2 hours.
+
+* Relevant: Guides the overall visual feel of the website.
+
+* Time-bound: 2 hrs
+
+### Design Icons for Website
+
+* Specific: Design custom icons for key features.
+
+* Measurable: Create at least 6 icons.
+
+* Achievable: Allocate 3 hours.
+
+* Relevant: Ensures consistency in visual design.
+
+* Time-bound: 3 hours
+
+### Design Graphics for Website
+
+* Specific: Design or source graphics for the website, such as images or illustrations.
+
+* Measurable: Finalize at least 5 graphic elements.
+
+* Achievable: Allocate 3 hours.
+
+* Relevant: Enhances the website's visual engagement.
+
+* Time-bound: 3 hrs
+
+### Finalize Branding (Logo and Visual Identity)
+
+* Specific: Finalize logo design and complete visual identity.
+
+* Measurable: Finalize one logo and establish brand colors.
+
+* Achievable: Allocate 3 hours.
+
+* Relevant: Strengthens brand identity for the website.
+
+* Time-bound: 3 hrs
+
+# 3. Environment Setup (4 Tasks)
+
+### Choose Tech Stack
+
+* Specific: Select the tech stack (HTML, CSS, JavaScript frameworks).
+
+* Measurable: Choose a final list of tools and frameworks.
+
+* Achievable: Allocate 2 hours.
+
+* Relevant: Ensures you're using modern and efficient technology.
+
+* Time-bound: 2 hrs
+
+### Set Up Version Control (Git)
+
+* Specific: Set up Git for version control.
+
+* Measurable: Initialize repository and create first commit.
+
+* Achievable: Allocate 1 hour.
+
+* Relevant: Ensures proper code management.
+
+* Time-bound: 1 hrs
+
+### Set Up Local Development Environment
+
+* Specific: Set up the local development environment for testing and development.
+
+* Measurable: Ensure environment is ready for development.
+
+* Achievable: Allocate 1 hour.
+
+* Relevant: Prepares the setup for coding.
+
+* Time-bound: 1 hrs
+
+### Set Up Project Management Tool
+
+* Specific: Use a project management tool like Trello or Jira for task tracking.
+
+* Measurable: Successfully set up project with key milestones.
+
+* Achievable: Allocate 1 hour.
+
+* Relevant: Ensures effective task management.
+
+* Time-bound: 1 hrs
+
+# 4. Development (9 Tasks)
+
+### Develop HTML Structure for Home Page
+
+* Specific: Build the HTML structure for the Home page.
+
+* Measurable: Complete HTML structure.
+
+* Achievable: Allocate 3 hours.
+
+* Relevant: Establishes the foundational structure for content.
+
+* Time-bound: 3 hrs
+
+### Develop HTML Structure for About Page
+
+* Specific: Build the HTML structure for the About page.
+
+* Measurable: Complete HTML structure.
+
+* Achievable: Allocate 3 hours.
+
+* Relevant: Ensures proper information layout.
+
+* Time-bound: 3 hrs
+
+### Develop HTML Structure for Projects Page
+
+* Specific: Build the HTML structure for the Projects page.
+
+* Measurable: Complete HTML structure.
+
+* Achievable: Allocate 3 hours.
+
+* Relevant: Displays project work.
+
+* Time-bound: 3 hrs
+
+### Style Website with CSS
+
+* Specific: Apply CSS styles to ensure visual consistency across all pages.
+
+* Measurable: Complete styling for at least 6 pages (Home, About, Projects, Blog, Store, Contact).
+
+* Achievable: Allocate 5 hours for this task.
+
+* Relevant: Ensures that the website has a cohesive and appealing visual design.
+
+* Time-bound: 5 hrs
+
+### Implement JavaScript for Interactivity
+
+* Specific: Add JavaScript to enable dynamic features (navigation, buttons, animations).
+
+* Measurable: Implement interactivity on at least 3 key areas (menu, form validation, project display).
+
+* Achievable: Allocate 4 hours for this task.
+
+* Relevant: Enhances user experience with interactive elements.
+
+* Time-bound: 4 hrs
+
+### Ensure Responsive Design
+
+* Specific: Make sure the website adapts to different screen sizes (mobile, tablet, desktop).
+
+* Measurable: Test and optimize the layout on at least 3 different devices (mobile, tablet, desktop).
+
+* Achievable: Allocate 3 hours for responsive design adjustments.
+
+* Relevant: Ensures accessibility and usability on all devices.
+
+* Time-bound: 3 hrs
+
+### Optimize Images for Performance
+
+* Specific: Compress and optimize all images for faster loading times.
+
+* Measurable: Ensure all images are optimized with a target of less than 1MB per image.
+
+* Achievable: Allocate 2 hours to complete image optimization.
+
+* Relevant: Improves site performance and user experience.
+
+* Time-bound: 2 hrs
+
+### Test Browser Compatibility
+
+* Specific: Test the website’s performance on various browsers (Chrome, Firefox, Safari, Edge).
+
+* Measurable: Ensure compatibility across at least 4 major browsers.
+
+* Achievable: Allocate 2 hours for browser testing.
+
+* Relevant: Ensures users have a consistent experience regardless of their browser.
+
+* Time-bound: 2 hrs
+
+### Conduct Usability Testing
+
+* Specific: Perform usability testing with at least 3 target users.
+
+* Measurable: Gather feedback and document at least 5 usability improvements.
+
+* Achievable: Allocate 3 hours for testing and feedback review.
+
+* Relevant: Identifies areas for improving user experience.
+
+* Time-bound: 3 hrs
+
+### Fix Bugs and Optimize Performance
+
+* Specific: Identify and resolve any bugs, and optimize the website for better performance.
+
+* Measurable: Fix at least 5 identified issues and reduce page load time to under 3 seconds.
+
+* Achievable: Allocate 4 hours for this task.
+
+* Relevant: Ensures the website operates smoothly and efficiently.
+
+* Time-bound: 4 hrs
+
+# 5. Deployment (3 Tasks)
+
+### Select and Set Up Hosting Platform
+
+* Specific: Research and choose a hosting platform (e.g., Bluehost, AWS, DigitalOcean).
+
+* Measurable: Finalize the selection and configure the hosting environment.
+
+* Achievable: Allocate 2 hours for setup.
+
+* Relevant: Ensures the website has a reliable and secure platform for deployment.
+
+* Time-bound: 2 hrs
+
+### Deploy Website to Live Server
+
+* Specific: Upload the website to the selected hosting platform and ensure all functions are working.
+
+* Measurable: Successfully deploy the entire site and perform a live check on all pages.
+
+* Achievable: Allocate 2 hours for deployment.
+
+* Relevant: Ensures the website is live and accessible to the public.
+
+* Time-bound: 2 hrs
+
+### Set Up Domain Name and SSL
+
+* Specific: Register and configure the domain name (e.g., example.com) and enable SSL for security.
+
+* Measurable: Successfully link the domain and verify SSL certificate.
+
+* Achievable: Allocate 1 hour.
+
+* Relevant: Ensures secure and easy access to the website.
+
+* Time-bound: 1 hrs
+
+# 6.Post-Deployment (2 Tasks)
+
+Monitor Website Performance
+
+* Specific: Use Google Analytics and other tools to monitor website traffic and performance.
+
+* Measurable: Set up and track at least 3 performance metrics (e.g., bounce rate, average session duration).
+
+* Achievable: Allocate 2 hours to set up and monitor tools.
+
+* Relevant: Helps in understanding user behavior and making further optimizations.
+
+* Time-bound: 2 hrs
+
+
+
+
+
+
+
+
+
+
+
