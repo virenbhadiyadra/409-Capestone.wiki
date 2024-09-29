@@ -1,0 +1,1 @@
+**Implement optimized animations that enhance user experience, based on a formal process of research, needs assessment, accessibility principles and best practices. Learning is demonstrated through documentation (of tasks, analysis and process) and in the final capstone product.**
