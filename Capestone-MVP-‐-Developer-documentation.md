@@ -179,6 +179,7 @@ Test the site in:
 * Safari
 * Microsoft Edge
 * Responsive Testing
+
 **Ensure the layout adjusts properly on:**
 
 * Desktop
