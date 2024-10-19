@@ -50,4 +50,3 @@ project-root/
 ├── script.js                       # Main JavaScript file
 └── style.css                       # Main CSS file for the site
 
-
