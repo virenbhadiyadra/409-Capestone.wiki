@@ -1,6 +1,4 @@
-# Task management
-
-This task management document outlines all the phases, tasks, and processes for the portfolio website project, detailing completed tasks, ongoing work, and future tasks. The goal of this document is to ensure the project stays on track and the deliverables meet the timeline and quality standards.
+ This task management document outlines all the phases, tasks, and processes for the portfolio website project, detailing completed tasks, ongoing work, and future tasks. The goal of this document is to ensure the project stays on track and the deliverables meet the timeline and quality standards.
 
 ## Research and Planning (6 Tasks)
 
@@ -132,7 +130,7 @@ Outcome: Secure and controlled database access.
 Description: Establish a connection between the website and the MySQL database using PHP.
 Outcome: Website is successfully connected to the MySQL database.
 
-## 2. Data Management and Form Handling (5 Tasks)
+## Data Management and Form Handling (5 Tasks)
 
 ### Task 1: Create PHP Script for Form Handling
 Description: Write PHP scripts to handle form submissions, sanitize inputs, and insert data into the database.
@@ -154,7 +152,7 @@ Outcome: Improved error handling for database interactions.
 Description: Set up regular database backups and document the process to export the database for deployment.
 Outcome: Secure and regular backups of the database.
 
-## 3. Deployment and Testing (4 Tasks)
+## Deployment and Testing (4 Tasks)
 
 ### Task 1: Deploy Database to Production Environment
 Description: Export the local database and import it into the production environment on CPanel.
