@@ -52,6 +52,16 @@ CREATE TABLE contacts (
 
 ```
 
+### 4. Create the admin_user tabel
+
+```sql
+CREATE TABLE admin_users (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(255) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+```
 
 # Frontend Development
 
@@ -69,12 +79,12 @@ The project includes several HTML files, each representing a different section o
 
 ### CSS Files
 
-Multiple CSS files are used to manage styles for different sections and pages:
+* style.css: General styling for all pages.
+* about.css: Specific styling for the About page.
+* footer.css: Footer design.
+* nav.css: Styling for the navigation bar.
+* admin.css: Custom styles for the admin panel.
 
-* style.css: Main stylesheet for general styles across the site.
-* about.css: Specific styles for the about page.
-* footer2.css: Styles dedicated to the footer.
-* nav.css: Styles related to the navigation menu.
 
 ### JavaScript
 
@@ -85,106 +95,94 @@ There are two JavaScript files:
 
 # Backend Development (PHP)
 
-The backend for this project is simple and focused on handling the contact form submission.
+## Contact Form Submission
+The form data is submitted to process_form.php, which:
 
-Contact Form Processing (process_form.php)
-1. Form Submission: The form data from contact.html is sent via POST to process_form.php.
-1. Validation: PHP sanitizes the inputs to ensure no malicious data is sent.
-1. Database Insertion: The sanitized data is inserted into the contacts table in the MySQL database.
-1. User Feedback: After submission, users are shown an alert (either success or error) and are redirected to the homepage.
+1. Validates and sanitizes user input.
+1. Stores data in the contacts table.
+1. Provides user feedback via JavaScript alerts.
 
-Sample Code for process_form.php
+## Admin Panel
+### Login Page:
 
-```php
-<?php
-$servername = "localhost";
-$username = "root";
-$password = "";
-$dbname = "portfolio_db";
+* admin_login.html allows admin login using username and password.
+* Passwords are hashed using PHP's password_hash().
+### Dashboard:
 
-$conn = new mysqli($servername, $username, $password, $dbname);
-
-if ($conn->connect_error) {
-    die("Connection failed: " . $conn->connect_error);
-}
-
-if ($_SERVER["REQUEST_METHOD"] == "POST") {
-    $name = $conn->real_escape_string($_POST['name']);
-    $email = $conn->real_escape_string($_POST['email']);
-    $message = $conn->real_escape_string($_POST['message']);
-
-    $sql = "INSERT INTO contacts (name, email, message) VALUES ('$name', '$email', '$message')";
-
-    if ($conn->query($sql) === TRUE) {
-        echo "<script>
-                alert('Thank you! Your message has been sent successfully.');
-                window.location.href = 'index.html';
-              </script>";
-    } else {
-        echo "<script>
-                alert('There was an error submitting your message. Please try again.');
-                window.location.href = 'index.html';
-              </script>";
-    }
-
-    $conn->close();
-}
-?>
-
-```
+* View, favorite, and delete messages.
 
 # Database Integration
 
 The database is used to store contact form submissions. Here's how you can manage the database setup and connection:
 
 * Database Name: portfolio_db
-* Table Name: contacts
+* Table Name: contacts, Admin_user
 
 Each form submission adds a new record to the contacts table, storing the user's name, email, message, and timestamp.
 
 # Deployment
+## 1. Upload Files
+* Log in to cPanel.
+* Upload all project files to the public_html directory.
+## 2. Set Up Database
+* Create a new database and user via cPanel's MySQL Databases.
+* Assign the user full permissions to the database.
+* Import the admin_panel.sql file via phpMyAdmin.
+## 3. Update PHP Files
+Update the database credentials in:
 
-The project can be deployed on a web server using CPanel. Here's how to do it:
+* process_form.php
+* dashboard.php
+* admin_login.php
 
-1. Upload Files to CPanel
-* Log in to your hosting provider's CPanel.
-* Navigate to File Manager and upload all project files to the public_html directory.
-2. Set Up the Database on CPanel
-* Go to MySQL Databases in CPanel.
-* Create a new database and a user, then assign the user full permissions on the new database.
-* Import the local database using PHPMyAdmin's import feature.
-3. Update the PHP Database Connection
-* Update the PHP database connection details in process_form.php to match your CPanel credentials:
+**Example:**
 
 ```php
-$servername = "your-cpanel-server";
-$username = "your-cpanel-username";
-$password = "your-cpanel-password";
-$dbname = "your-cpanel-database";
-
+$servername = "localhost";
+$username = "cpanel_username";
+$password = "cpanel_password";
+$dbname = "cpanel_database";
 ```
 
 # Testing
-Thorough testing ensures that the site works across all devices and browsers.
 
-**Functional Testing**
-* Test the contact form to ensure data is submitted and stored in the database.
-* Test navigation links to ensure they correctly route to all sections.
-
-**Cross-Browser Testing**
-Test the site in:
+## Functional Testing
+* Verify the contact form stores data in the database.
+* Test admin panel login and dashboard functionalities.
+## Cross-Browser Testing
+Ensure compatibility with:
 
 * Google Chrome
-* Firefox
-* Safari
+* Mozilla Firefox
 * Microsoft Edge
-* Responsive Testing
+* Safari
+## Responsive Testing
+* Check layouts on mobile, tablet, and desktop screens.
 
-**Ensure the layout adjusts properly on:**
+# Scripts and Code Examples
 
-* Desktop
-* Tablet
-* Mobile devices
+## Contact Form Submission
+```php
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $name = $_POST['name'];
+    $email = $_POST['email'];
+    $message = $_POST['message'];
+    $sql = "INSERT INTO contacts (name, email, message) VALUES ('$name', '$email', '$message')";
+    if ($conn->query($sql) === TRUE) {
+        echo "Message saved!";
+    }
+}
+```
+## Admin Panel: Toggle Favorite
+```php
+if (isset($_POST['favorite_id'])) {
+    $id = $_POST['favorite_id'];
+    $sql = "UPDATE contacts SET is_favorite = NOT is_favorite WHERE id = $id";
+    $conn->query($sql);
+}
+```
+
+
 
 
 
