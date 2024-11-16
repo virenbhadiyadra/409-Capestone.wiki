@@ -78,12 +78,32 @@ Familiarity with Git and GitHub for version control.
 
 **Frontend**
 
-* Technologies Used: HTML, CSS, JavaScript
-* Key Features:
-Navigation Menu: Includes links to Home, Projects, About, and Contact pages.
-Animations: Smooth animations implemented using CSS and JavaScript for enhanced user experience.
-Testimonials: Rotating testimonials showcasing client feedback.
-Contact Form: Allows users to send inquiries, styled for consistency with the theme.
+**Technologies Used:** HTML, CSS, JavaScript
+**Key Features:**
+* Navigation Menu: Includes links to Home, Projects, About, and Contact pages.
+* Animations: Smooth animations implemented using CSS and JavaScript for enhanced user experience.
+* Testimonials: Rotating testimonials showcasing client feedback.
+* Contact Form: Allows users to send inquiries, styled for consistency with the theme.
+
+**Backend**
+
+**Technologies Used:** PHP, MySQL
+**Key Features:**
+* Form Handling: Securely captures and stores user messages in the database.
+* Admin Login: Session-based login system with password hashing for secure access.
+* Admin Panel:
+* View, prioritize (favorite), and delete messages.
+
+**Database**
+
+**Database Name:** contact_form_db
+**Tables:**
+* contacts:
+Stores user-submitted contact messages.
+Includes columns for id, name, email, message, is_favorite, and created_at.
+* admin_users:
+Stores admin credentials with hashed passwords for secure authentication.
+
 
 
 
