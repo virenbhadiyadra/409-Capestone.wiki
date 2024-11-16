@@ -214,6 +214,88 @@ hamburger.addEventListener('click', () => {
 [MDN: Element.classList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)
 [MDN: EventTarget.addEventListener()](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
 
+# Dynamic Testimonial Slider with JavaScript
+
+---
+
+## **Introduction**
+
+Displaying testimonials dynamically is an excellent way to enhance user engagement on websites. This document explains how to create a simple testimonial slider using JavaScript, where testimonials change automatically every 5 seconds.
+
+---
+
+## **Code**
+
+```javascript
+let currentTestimonial = 0;
+const testimonials = document.querySelectorAll(".testimonial-card");
+const totalTestimonials = testimonials.length;
+
+function showNextTestimonial() {
+    testimonials[currentTestimonial].style.display = "none"; // Hide current testimonial
+    currentTestimonial = (currentTestimonial + 1) % totalTestimonials; // Move to the next testimonial
+    testimonials[currentTestimonial].style.display = "block"; // Show next testimonial
+}
+
+// Change testimonial every 5 seconds
+setInterval(showNextTestimonial, 5000);
+```
+
+## HTML Structure Example
+
+```html
+<div class="testimonials-container">
+    <div class="testimonial-card" style="display: block;"> <!-- Initially visible -->
+        <p>"This is an amazing service!"</p>
+        <p>- Client 1</p>
+    </div>
+    <div class="testimonial-card" style="display: none;">
+        <p>"I am very satisfied with the work."</p>
+        <p>- Client 2</p>
+    </div>
+    <div class="testimonial-card" style="display: none;">
+        <p>"Highly recommend to everyone!"</p>
+        <p>- Client 3</p>
+    </div>
+    <div class="testimonial-card" style="display: none;">
+        <p>"Professional and reliable!"</p>
+        <p>- Client 4</p>
+    </div>
+</div>
+```
+## css 
+
+```css
+.testimonials-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+}
+
+.testimonial-card {
+    display: none; /* Hide all testimonials initially */
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+```
+
+## resources
+
+[MDN: setInterval()](https://developer.mozilla.org/en-US/docs/Web/API/Window/setInterval)
+
+
+
+
 
 
 
