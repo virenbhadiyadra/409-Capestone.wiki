@@ -293,6 +293,95 @@ setInterval(showNextTestimonial, 5000);
 
 [MDN: setInterval()](https://developer.mozilla.org/en-US/docs/Web/API/Window/setInterval)
 
+# Certificate Viewer Modal with JavaScript
+
+---
+
+## **Introduction**
+
+This document outlines a simple JavaScript implementation to create a certificate viewer modal. Users can click on a certificate thumbnail to view it in full size within a modal overlay. The modal also includes a close button for user convenience.
+
+---
+
+## **Code Explanation**
+
+### **JavaScript Code**
+
+```javascript
+// Function to open the full certificate in a modal
+function showCertificate(src) {
+    document.getElementById('fullCertificate').src = src;
+    document.getElementById('certificateModal').style.display = 'flex';
+}
+
+// Function to close the modal
+function closeModal() {
+    document.getElementById('certificateModal').style.display = 'none';
+}
+```
+## CSS Styling Example
+```css
+
+.certificates-container img {
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 5px;
+    transition: transform 0.3s;
+}
+
+.certificates-container img:hover {
+    transform: scale(1.1);
+}
+
+/* Modal Styling */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    position: relative;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.modal-content img {
+    max-width: 90%;
+    max-height: 90%;
+}
+
+.modal-content button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #ff6f61;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.modal-content button:hover {
+    background-color: #ff4f3a;
+}
+```
+
+## Resources
+
+[MDN: CSS Flexbox](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_flexible_box_layout)
+
 
 
 
