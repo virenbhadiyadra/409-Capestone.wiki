@@ -24,17 +24,7 @@ Powered by tools HTML, CSS/SCSS, JavaScript, PHP, and MySQL, the website integra
 
 ## Planning and Research
 
-### Description:
-
-I began by identifying the purpose and audience for the website. Research included reviewing modern portfolio design trends and UX best practices to ensure the website was engaging and functional. Tools like Toggl were used for task management, and a sitemap was created to define the project structure.
-
-### Challenges:
-
-Structuring the content for clarity and appeal. Organizing multiple project pages and user flow for intuitive navigation.
-
-### Solution:
-
-Created a detailed sitemap and wireframes for the homepage, about page, projects page, and contact form.
+I began by identifying the purpose and audience for the website. Research included reviewing modern portfolio design trends and UX best practices to ensure the website was engaging and functional. Tools like Toggl were used for task management, and a sitemap was created to define the project structure. Structuring the content for clarity and appeal. Organizing multiple project pages and user flow for intuitive navigation. Created a detailed sitemap and wireframes for the homepage, about page, projects page, and contact form.
 
 ### Image Ideas:
 
@@ -43,17 +33,7 @@ Created a detailed sitemap and wireframes for the homepage, about page, projects
 
 ## Design
 
-### Description:
-
-I focused on designing a visually cohesive experience by creating a dark-themed aesthetic (#221F1F) with accent colors to highlight interactive elements. Animations were integrated to enhance user engagement. Moodboards were created to finalize color palettes and typography.
-
-### Challenges:
-
-Achieving a balance between aesthetics and functionality.
-
-### Solution:
-
-Iterated on designs using Figma to ensure a polished look that aligned with the portfolio's purpose.
+I focused on designing a visually cohesive experience by creating a dark-themed aesthetic (#221F1F) with accent colors to highlight interactive elements. Animations were integrated to enhance user engagement. Moodboards were created to finalize color palettes and typography. Achieving a balance between aesthetics and functionality. Iterated on designs using Figma to ensure a polished look that aligned with the portfolio's purpose.
 
 ### Image Ideas:
 
@@ -62,17 +42,7 @@ Iterated on designs using Figma to ensure a polished look that aligned with the 
 
 ## Development
 
-### Description:
-
-The site was developed using HTML, CSS/SCSS for structure and styling, and JavaScript for interactivity. PHP and MySQL were integrated to manage contact form submissions and power the admin panel. Key milestones included building a responsive design, implementing scroll-based animations using Intersection Observer API, and creating an admin panel for managing projects and messages.
-
-### Challenges:
-
-Debugging issues with PHP and MySQL integration for storing contact form data. Ensuring animations were smooth and performance-optimized.
-
-### Solution:
-
-Resolved database issues by troubleshooting PHP scripts and refining SQL queries. Used browser dev tools and Lighthouse for performance testing and optimizations.
+The site was developed using HTML, CSS/SCSS for structure and styling, and JavaScript for interactivity. PHP and MySQL were integrated to manage contact form submissions and power the admin panel. Key milestones included building a responsive design, implementing scroll-based animations using Intersection Observer API, and creating an admin panel for managing projects and messages. Debugging issues with PHP and MySQL integration for storing contact form data. Ensuring animations were smooth and performance-optimized. Resolved database issues by troubleshooting PHP scripts and refining SQL queries. Used browser dev tools and Lighthouse for performance testing and optimizations.
 
 ### Image Ideas:
 
@@ -81,17 +51,7 @@ Resolved database issues by troubleshooting PHP scripts and refining SQL queries
 
 ## Testing and Iteration
 
-### Description:
-
-Conducted usability testing with peers to gather feedback. Iterated on the navigation and layout based on heatmap data and performance insights.
-
-### Challenges:
-
-Improving performance metrics for faster load times.
-
-### Solution:
-
-Compressed images and optimized animations to reduce load times while retaining quality.
+Conducted usability testing with peers to gather feedback. Iterated on the navigation and layout based on heatmap data and performance insights. Improving performance metrics for faster load times. Compressed images and optimized animations to reduce load times while retaining quality.
 
 ### Image Ideas:
 
