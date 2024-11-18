@@ -33,7 +33,7 @@ I began by identifying the purpose and audience for the website. Research includ
 
 ## Design
 
-I focused on designing a visually cohesive experience by creating a dark-themed aesthetic (#221F1F) with accent colors to highlight interactive elements. Animations were integrated to enhance user engagement. Moodboards were created to finalize color palettes and typography. Achieving a balance between aesthetics and functionality. Iterated on designs using Figma to ensure a polished look that aligned with the portfolio's purpose.
+I focused on designing a visually cohesive experience by creating a dark-themed aesthetic with accent colors to highlight interactive elements. Animations were integrated to enhance user engagement. Moodboards were created to finalize color palettes and typography. Achieving a balance between aesthetics and functionality. Iterated on designs using Figma to ensure a polished look that aligned with the portfolio's purpose.
 
 ### Image Ideas:
 
