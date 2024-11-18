@@ -26,7 +26,7 @@ Powered by tools HTML, CSS/SCSS, JavaScript, PHP, and MySQL, the website integra
 
 ### Description:
 
-I began by identifying the purpose and audience for the website. Research included reviewing modern portfolio design trends and UX best practices to ensure the website was engaging and functional. Tools like Trello were used for task management, and a sitemap was created to define the project structure.
+I began by identifying the purpose and audience for the website. Research included reviewing modern portfolio design trends and UX best practices to ensure the website was engaging and functional. Tools like Toggl were used for task management, and a sitemap was created to define the project structure.
 
 ### Challenges:
 
