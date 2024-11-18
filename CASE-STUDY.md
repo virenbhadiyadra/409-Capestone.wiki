@@ -55,8 +55,8 @@ Conducted usability testing with peers to gather feedback. Iterated on the navig
 
 ### Image Ideas:
 
-Heatmap screenshots showing user interactions.
-Before-and-after performance metrics.
+* Heatmap screenshots showing user interactions.
+* Before-and-after performance metrics.
 
 
 
